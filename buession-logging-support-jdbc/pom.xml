@@ -1,22 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+		 xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
 	<name>Buession Logging Support JDBC</name>
 	<modelVersion>4.0.0</modelVersion>
 	<parent>
 		<groupId>com.buession.logging</groupId>
 		<artifactId>buession-logging-parent</artifactId>
 		<relativePath>../buession-logging-parent</relativePath>
-		<version>3.0.0</version>
+		<version>3.0.1</version>
 	</parent>
 	<artifactId>buession-logging-support-jdbc</artifactId>
-	<url>https://security.buession.com/</url>
+	<url>https://logging.buession.com/</url>
 	<description>Buession Logging Framework For Support JDBC</description>
 	<packaging>jar</packaging>
 
 	<organization>
 		<name>buession.com Inc.</name>
-		<url>http://www.buession.com/</url>
+		<url>https://www.buession.com/</url>
 	</organization>
 
 	<developers>
