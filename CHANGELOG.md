@@ -2,6 +2,16 @@
 ===========================
 
 
+## [3.0.2](https://github.com/buession/buession-logging/releases/tag/v3.0.2) (2026-12-xx)
+
+### 🔨依赖升级
+
+- [依赖库版本升级和安全漏洞修复](https://github.com/buession/buession-parent/releases/tag/v5.0.2)
+
+
+---
+
+
 ## [3.0.1](https://github.com/buession/buession-logging/releases/tag/v3.0.1) (2026-12-03)
 
 ### 🔨依赖升级
