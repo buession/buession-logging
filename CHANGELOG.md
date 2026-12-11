@@ -9,6 +9,11 @@
 - [依赖库版本升级和安全漏洞修复](https://github.com/buession/buession-parent/releases/tag/v5.0.2)
 
 
+### 🐞 Bug 修复
+
+- 修复请求参数 requestParameters 永远保存不到日志的 BUG
+
+
 ---
 
 
