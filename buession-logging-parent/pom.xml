@@ -7,13 +7,13 @@
 		<groupId>com.buession</groupId>
 		<artifactId>parent</artifactId>
 		<relativePath/>
-		<version>5.0.1</version>
+		<version>5.0.2</version>
 	</parent>
 	<groupId>com.buession.logging</groupId>
 	<artifactId>buession-logging-parent</artifactId>
 	<url>https://logging.buession.com/</url>
 	<description>Buession Logging Framework Parent</description>
-	<version>3.0.1</version>
+	<version>3.0.2</version>
 	<packaging>pom</packaging>
 
 	<organization>
@@ -72,8 +72,8 @@
 	</modules>
 
 	<properties>
-		<buession.version>5.0.1</buession.version>
-		<buession.springboot.version>5.0.1</buession.springboot.version>
+		<buession.version>5.0.2</buession.version>
+		<buession.springboot.version>5.0.2</buession.springboot.version>
 	</properties>
 
 	<dependencyManagement>

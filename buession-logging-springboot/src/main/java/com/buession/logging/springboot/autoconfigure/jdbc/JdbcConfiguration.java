@@ -95,7 +95,7 @@ public class JdbcConfiguration extends AbstractJdbcConfiguration {
 	}
 
 	@Bean(name = "loggingJdbcTemplate")
-	@ConditionalOnMissingBean(name = "loggingJdbcDataSource")
+	@ConditionalOnMissingBean(name = "loggingJdbcTemplate")
 	public JdbcTemplate jdbcTemplate(@Qualifier("loggingJdbcDataSource") DataSource dataSource) {
 		return super.jdbcTemplate(dataSource);
 	}
