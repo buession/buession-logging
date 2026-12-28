@@ -53,9 +53,15 @@ public class DefaultConsoleLogDataFormatter implements ConsoleLogDataFormatter {
 
 		String message = template;
 
-		message = replace(message, "principal", logData.getPrincipal().toString());
-		message = replace(message, "uid", logData.getPrincipal().getId());
-		message = replace(message, "username", logData.getPrincipal().getUserName());
+		if(logData.getPrincipal() == null){
+			message = replace(message, "principal", null);
+			message = replace(message, "uid", null);
+			message = replace(message, "username", null);
+		}else{
+			message = replace(message, "principal", logData.getPrincipal().toString());
+			message = replace(message, "uid", logData.getPrincipal().getId());
+			message = replace(message, "username", logData.getPrincipal().getUserName());
+		}
 
 		String loginDateTime = logData.getDateTime().toString();
 		message = replace(message, "date_time", loginDateTime);
@@ -104,8 +110,8 @@ public class DefaultConsoleLogDataFormatter implements ConsoleLogDataFormatter {
 		message = replace(message, "district_name", logData.getLocation().getDistrict().getName());
 		message = replace(message, "district_full_name", logData.getLocation().getDistrict().getFullName());
 
-		message = replace(message, "status", logData.getStatus() == null ? Constants.EMPTY_STRING :
-				logData.getStatus().name());
+		message = replace(message, "status",
+				logData.getStatus() == null ? Constants.EMPTY_STRING : logData.getStatus().name());
 
 		message = replace(message, "extra", buildMap(logData.getExtra()));
 
@@ -113,8 +119,7 @@ public class DefaultConsoleLogDataFormatter implements ConsoleLogDataFormatter {
 	}
 
 	protected static String replace(final String message, final String varName, final String value) {
-		return Validate.hasText(varName) ? StringUtils.replace(message, "${" + varName + '}', value)
-				: message;
+		return Validate.hasText(varName) ? StringUtils.replace(message, "${" + varName + '}', value) : message;
 	}
 
 	protected static String buildMap(final Map<String, Object> parameters) {
