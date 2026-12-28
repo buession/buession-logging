@@ -12,6 +12,7 @@
 ### 🐞 Bug 修复
 
 - 修复请求参数 requestParameters 永远保存不到日志的 BUG
+- 修复 JdbcConfiguration JdbcTemplate @ConditionalOnMissingBean 写错 Bean 名
 
 
 ---
