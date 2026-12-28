@@ -2,7 +2,7 @@
 ===========================
 
 
-## [3.0.2](https://github.com/buession/buession-logging/releases/tag/v3.0.2) (2026-12-xx)
+## [3.0.2](https://github.com/buession/buession-logging/releases/tag/v3.0.2) (2026-12-29)
 
 ### 🔨依赖升级
 
